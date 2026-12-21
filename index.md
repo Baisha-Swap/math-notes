@@ -10,6 +10,7 @@ title: ホーム
 ## 数学
 
 - [Test](/articles/test.md)
+- [Gronwallの不等式](/articles/gronwall-inequality.md)
 - 工事中
 
 ## 物理

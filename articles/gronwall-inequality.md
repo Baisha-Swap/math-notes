@@ -127,7 +127,7 @@ z(t)=\displaystyle\int_{0}^t \dot{z}(s)ds \\
 \end{cases}
 $$
 
-${}L=\max(1+|a|,|b|){}$ ととれば,
+${}L=\max(1+\lvert a\rvert ,\lvert b\rvert){}$ ととれば,
 
 $$
 u(t)\le L\int_{0}^tu(t)ds+|c|\int_{0}^t|x(s)\dot{x}(s)|ds

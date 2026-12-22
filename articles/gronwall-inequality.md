@@ -97,7 +97,7 @@ $$
 $$
 \begin{cases}
 \ddot{x}+a\dot{x}+bx+cx\dot x=0 \\
-\ddot{y}+a\dot{y}+b\dot{y}=0 \\
+\ddot{y}+a\dot{y}+by=0 \\
 x(0)=y(0) =x_{0} \\
 \dot{x}(0)=\dot{y}(0) =v_{0}
 \end{cases}
